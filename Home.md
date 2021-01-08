@@ -35,7 +35,7 @@ Git 브랜치 전략 세우기
 
 |주차|요약내용|
 |------|---|
-|[1주차](https://github.com/DNDACADEMY/dnd-notice/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|팀장선정, 아이디어 선정, 기획서 작성, 요구사항 정리|
+|[1주차](https://github.com/dnd-mentee-4th/dnd-notice/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|팀장선정, 아이디어 선정, 기획서 작성, 요구사항 정리|
 |[2주차](https://github.com/DNDACADEMY/dnd-notice/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|기술 스택 선정, 프로젝트 세팅, 아키텍쳐|
 |[3주차](https://github.com/DNDACADEMY/dnd-notice/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|스펙 구체화, 이슈 생성 및 관리(트렐로, 노션 등)|
 |[4주차](https://github.com/DNDACADEMY/dnd-notice/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B3%BC%EC%A0%9C)|코딩 컨벤션 문서 만들기, 코드 포멧팅 플러그인 설치, Git 브랜치 전략 세우기|
