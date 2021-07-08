@@ -37,9 +37,9 @@ Git 브랜치 전략 세우기
 |------|---|
 |[1주차](https://github.com/DNDACADEMY/dnd-notice/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|팀장선정, 아이디어 선정, 기획서 작성, 요구사항 정리|
 |[2주차](https://github.com/DNDACADEMY/dnd-notice/wiki/2%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|기술 스택 선정, 프로젝트 세팅, 아키텍쳐|
-|[3주차](https://github.com/DNDACADEMY/dnd-notice/wiki/3%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|중간발표|
-|[4주차](https://github.com/DNDACADEMY/dnd-notice/wiki/4%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|스펙 구체화, 이슈 생성 및 관리(트렐로, 노션 등)|
-|[5주차](https://github.com/DNDACADEMY/dnd-notice/wiki/5%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|코딩 컨벤션 문서 만들기, 코드 포멧팅 플러그인 설치, Git 브랜치 전략 세우기|
+|[3주차](https://github.com/DNDACADEMY/dnd-notice/wiki/3%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|스펙 구체화, 이슈 생성 및 관리(트렐로, 노션 등)|
+|[4주차](https://github.com/DNDACADEMY/dnd-notice/wiki/4%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|코딩 컨벤션 문서 만들기, 코드 포멧팅 플러그인 설치, Git 브랜치 전략 세우기|
+|[5주차](https://github.com/DNDACADEMY/dnd-notice/wiki/5%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|중간발표|
 |[6주차](https://github.com/DNDACADEMY/dnd-notice/wiki/6%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|배포준비, 이슈 우선순위에 따른 개발 일정 검토|
 |[7주차](https://github.com/DNDACADEMY/dnd-notice/wiki/7%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|배포준비|
 |[8주차](https://github.com/DNDACADEMY/dnd-notice/wiki/8%EC%A3%BC%EC%B0%A8-%EB%AF%B8%EC%85%98)|최종 발표|
